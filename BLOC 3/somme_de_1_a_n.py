@@ -1,0 +1,17 @@
+
+# exercice of Somme de 1 à N
+
+n = int(input("N : "))
+
+s = 0
+
+i = 1
+
+while i <= n:
+    s = s + i
+    i = i + 1
+print("somme :", s)
+
+    
+
+    
